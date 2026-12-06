@@ -1,5 +1,5 @@
 <div align="center">
-
+ 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/branding/capshot-logo-white.png">
   <img src="assets/branding/capshot-logo-black.png" alt="Capshot" height="64">
